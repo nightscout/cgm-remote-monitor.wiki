@@ -8,11 +8,12 @@ Some reusable functions are also included, such as showNotification() and lots o
 * `http://localhost:1337/?drawer=true`
 * `http://localhost:1337/?toolbar=false`
 
-## Users
+### For Users
 * `?drawer=true` opens the drawer
+* `?mute=true` use this carefully and this will **mute** all alarms!!!
 * `?toolbar=false` hides the toolbar
 
-## Developers
+### For Developers
 * `?experiments=true` hamburger?
-* `?mute=true` do not use this -- **seriously** -- it will **mute** all alarms!!!
 * `?notify=Hello,_world!` underscores will become spaces
+* `?notify=Something_went_wrong!&notifytype=urgent` valid notifytype(s): *info, success, warn, urgent* 
