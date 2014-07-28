@@ -1,5 +1,5 @@
 # User Interface Utilities
-I created this as a catch-all for the toolbar and settings drawer. It makes a lot of sense to merge dropdown.js with this file, so I just did that.
+I created `ui-utils.js` as a catch-all for the toolbar and settings drawer. It makes a lot of sense to merge dropdown.js with this file, so I just did that.
 
 Some reusable functions are also included, such as showNotification() and lots of querystring parameters.
 
