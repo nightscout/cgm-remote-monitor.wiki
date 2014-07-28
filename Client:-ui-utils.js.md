@@ -16,4 +16,8 @@ Some reusable functions are also included, such as showNotification() and lots o
 ### For Developers
 * `?experiments=true` hamburger?
 * `?notify=Hello,_world!` underscores will become spaces
-* `?notify=Something_went_wrong!&notifytype=urgent` valid notifytype(s): *info, success, warn, urgent* 
+* `?notify=Something_went_wrong!&notifytype=urgent`
+
+#### notifytype
+Valid *notifytype* values are *info, success, warn, urgent*. Info has a blue background, success is green, warn is yellow, and urgent is red. When a *notifytype* is not specified, *urgent* is assumed.
+
