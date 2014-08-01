@@ -1,0 +1,1 @@
+To make sure no one accesses your data or changes your security, the API has a simple security key that you need to 
