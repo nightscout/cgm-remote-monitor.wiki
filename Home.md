@@ -13,5 +13,5 @@ We have been adding a lot of features, so I decided to start compiling some (pre
 ## Nightscout Client Javascript
 * [Client: ui-utils.js](https://github.com/nightscout/cgm-remote-monitor/wiki/Client:-ui-utils.js)
 
-## Nightscout Main Wiki, that covers more the just cgm remote monitor
+## Nightscout Main Wiki, that covers more topics
 * [Nightscout main wiki](https://github.com/nightscout/nightscout.github.io/wiki)
