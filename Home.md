@@ -7,7 +7,8 @@ We have been adding a lot of features, so I decided to start compiling some (pre
 * Blog: [0.3.0 Released](https://github.com/nightscout/cgm-remote-monitor/wiki/0.3.0-Release-Notes)
 
 ## Nightscout API v1.0.0-beta
-* [API Endpoints](https://github.com/nightscout/cgm-remote-monitor/wiki/API-v1.0.0-beta-Endpoints)
+These endpoints and the format of the data the API delivers is subject to change before the API v1.0 release.
+* [API Endpoints](API-v1.0.0-beta-Endpoints)
 * [API Security: API_SECRET](API-v1.0.0-beta-Security)
 
 ## Nightscout Client Javascript
