@@ -12,7 +12,7 @@ These endpoints and the format of the data the API delivers is subject to change
 * [API Security: API_SECRET](API-v1.0.0-beta-Security)
 
 ## Nightscout Client Javascript
-* [Client: ui-utils.js](Client:-ui-utils.js)
+* [Client: ui-utils.js](./Client:-ui-utils.js)
 
 ## Nightscout Main Wiki, that covers more topics
 * [Nightscout main wiki](https://github.com/nightscout/nightscout.github.io/wiki)
