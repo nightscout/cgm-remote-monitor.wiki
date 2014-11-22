@@ -6,11 +6,11 @@
  * 	Coverage rates for new and updated code
  * 	Document what unit tests are / how they work / how to do them
 * Way to opt in to share data with researchers
-* 	Put preference in now, even before we add the capability (https://github.com/nightscout/android-uploader/issues/73)
+ * 	Put preference in now, even before we add the capability (https://github.com/nightscout/android-uploader/issues/73)
 * Authorization/authentication (https://github.com/nightscout/cgm-remote-monitor/issues/270)
 * Medtronic Uploader (https://github.com/nightscout/android-uploader/issues/77)
 * Native Android monitor
-* 	What goes into android-uploader vs. a new monitor app?
+ * 	What goes into android-uploader vs. a new monitor app?
 * QR code or similar to get connection strings into the uploader (https://github.com/nightscout/android-uploader/issues/74)
 * Alarm thresholds (https://github.com/nightscout/cgm-remote-monitor/issues/271)
 * Treatment entry apps (Pebble and phone)
@@ -29,7 +29,7 @@
 * Notifications (SMS / push)
 * On initial startup, go straight to settings / install wizard
 * Easier deploy options
-* 	Make sure they are compatible with upgrade & support responsibilities
+ * 	Make sure they are compatible with upgrade & support responsibilities
 * Native iOS monitor app
 * Re-organize D3 code to be modular
 * Redesign app to be more responsive
