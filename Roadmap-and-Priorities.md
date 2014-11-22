@@ -1,10 +1,10 @@
 # Current projects:
 * MQTT (https://github.com/nightscout/android-uploader/issues/76 and https://github.com/nightscout/cgm-remote-monitor/issues/272)
 * Unit tests
-* 	Cgm-remote-monitor (https://github.com/nightscout/cgm-remote-monitor/issues/268)
-* 	Android-uploader (https://github.com/nightscout/android-uploader/issues/75)
-* 	Coverage rates for new and updated code
-* 	Document what unit tests are / how they work / how to do them
+ * 	Cgm-remote-monitor (https://github.com/nightscout/cgm-remote-monitor/issues/268)
+ * 	Android-uploader (https://github.com/nightscout/android-uploader/issues/75)
+ * 	Coverage rates for new and updated code
+ * 	Document what unit tests are / how they work / how to do them
 * Way to opt in to share data with researchers
 * 	Put preference in now, even before we add the capability (https://github.com/nightscout/android-uploader/issues/73)
 * Authorization/authentication (https://github.com/nightscout/cgm-remote-monitor/issues/270)
