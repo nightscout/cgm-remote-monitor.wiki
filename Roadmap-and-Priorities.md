@@ -16,13 +16,13 @@
 * Treatment entry apps (Pebble and phone)
 
 # Priorities:
-@bewest: MQTT, Unit tests, Auth, Research opt-in, Alarm thresholds
-@ktind: MQTT, Unit tests, Research opt-in, QR code
-@rnpenguin: MQTT, Native Android monitor app, Unit tests
-@scottleibrand: Medtronic Uploader, Alarm thresholds, Auth, Research opt-in
-@danamlewis: Research opt-in; Auth; treatment entry apps
-@jimsiff: Easier deploy options (Azure and Heroku buttons)
-@trhodeos: MQTT (deltas)
+* @bewest: MQTT, Unit tests, Auth, Research opt-in, Alarm thresholds
+* @ktind: MQTT, Unit tests, Research opt-in, QR code
+* @rnpenguin: MQTT, Native Android monitor app, Unit tests
+* @scottleibrand: Medtronic Uploader, Alarm thresholds, Auth, Research opt-in
+* @danamlewis: Research opt-in; Auth; treatment entry apps
+* @jimsiff: Easier deploy options (Azure and Heroku buttons)
+* @trhodeos: MQTT (deltas)
 
 # Backlog:
 * Camping mode
@@ -33,7 +33,8 @@
 * Native iOS monitor app
 * Re-organize D3 code to be modular
 * Redesign app to be more responsive
-* Android uploader graph UI: webview, or something else?  Don’t hide / cut off data.
+* Android uploader graph UI: webview, or something else?
+ *  Don’t hide / cut off data.
 * Care portal UI
 * Custom alarm plugins
 * Android wear
