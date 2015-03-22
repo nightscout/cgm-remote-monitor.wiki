@@ -19,6 +19,16 @@ Choosing a test branch is easy.  Use the list below to help you understand how t
 
 Development occurs constantly.  The first thing you should do is update your copy of dev.  Login to GitHub, then go to the [Update Fork Tool](http://nightscout.github.io/pages/update-fork/) and update your dev branch.
 
+If your dev is up to date, you will see the message and star below.
+
+![Fork Updated Image](http://www.nightscout.info/wp-content/uploads/2015/03/Screen-Shot-2015-03-22-at-2.06.14-AM.png)
+
+If your dev needs an update, you will see a blue link similar to the image below.  
+
+![Fork needs an update Image](http://www.nightscout.info/wp-content/uploads/2015/03/Screen-Shot-2015-03-22-at-2.17.26-AM.png)
+
+Click the blue link and you will be taken to a GitHub screen.  Press the green "Create Pull Request" button.  Then in the lower right (may need to scroll), click the "Merge Pull Request" button, then the green "Confirm Merge" button.
+ 
 ### Create the test branch
 
 This step is only required if your repository does not contain a copy of the branch you wish to test.  This is common with wip and release branches.  Switch to your dev branch, then create a new branch based on dev, using the same name as the branch you wish to test.
