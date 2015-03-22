@@ -35,7 +35,9 @@ If your dev needs an update, you will see a blue link similar to the image below
 If your dev is up to date, you will see the message and star below.
 
 [[images/test-branch/fork-updated.png|width=250px|alt=Fork Updated Image]]
- 
+
+If you plan to test dev, then skip the next two steps and move on to "Deploy your test website"
+
 ### Create the test branch
 
 This step is required if your repository does not have a copy of the branch you wish to test.  This is common with wip and release branches.  This step is not required if you plan to test the dev branch.
