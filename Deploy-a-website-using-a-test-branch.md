@@ -1,6 +1,6 @@
 ### Outline
 
-1. Identify the test branch
+1. Identify the test branch in the Nightscout repository
 2. Update your dev branch
 3. Create a test branch in your repository (if necessary)
 4. Update your test branch
