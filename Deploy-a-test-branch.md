@@ -1,7 +1,7 @@
 ### Outline
 
 * Identify the test branch in the Nightscout repository
-* Update your dev branch
+* Update the dev branch in your personal repository
 * Create a test branch in your repository (if necessary)
 * Update your test branch
 * Deploy your test website
