@@ -3,7 +3,7 @@
 * Identify the test branch in the Nightscout repository
 * Update the dev branch in your personal repository
 * Create a test branch in your repository (if necessary)
-* Update your test branch
+* Update your test branch (if necessary)
 * Deploy your test website
 * Website setup examples
 
@@ -38,7 +38,7 @@ If your dev is up to date, you will see the message and star below.
  
 ### Create the test branch
 
-This step is required if your repository does not have a copy of the branch you wish to test.  This is common with wip and release branches.  
+This step is required if your repository does not have a copy of the branch you wish to test.  This is common with wip and release branches.  This step is not required if you plan to test the dev branch.
 
 1. Login to GitHub and go to your cgm-remote-monitor repository.
 2. Switch to your dev branch
@@ -52,7 +52,7 @@ This step is required if your repository does not have a copy of the branch you 
 
 ### Update your test branch
 
-Use the [Update Fork Tool](http://nightscout.github.io/pages/update-fork/) to update your test branch.
+Use the [Update Fork Tool](http://nightscout.github.io/pages/update-fork/) to update your test branch.  This step is not required if you plan to test the dev branch.
 
 ### Deploy your test website
 
