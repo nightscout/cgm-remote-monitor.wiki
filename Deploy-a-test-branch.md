@@ -52,7 +52,7 @@ This step is required if your repository does not have a copy of the branch you 
 
 ### Update your test branch
 
-Use the [Update Fork Tool](http://nightscout.github.io/pages/update-fork/) to update your test branch.  This step is not required if you plan to test the dev branch.
+Use the [Update Fork Tool](http://nightscout.github.io/pages/update-fork/) to update your test branch.  The process is the same as above for updating your dev branch.  This step is not required if you plan to test the dev branch.
 
 ### Deploy your test website
 
