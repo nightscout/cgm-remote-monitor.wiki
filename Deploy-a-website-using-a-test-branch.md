@@ -1,19 +1,19 @@
 ### Outline
 
-1. Identify the test branch of code to deploy
-2. Update your copy of dev
-3. Create a test branch in your fork (if necessary)
-4. Update your branch using the Update Fork tool
+1. Identify the test branch
+2. Update your dev branch
+3. Create a test branch in your repository (if necessary)
+4. Update your test branch
 5. Deploy to Azure or Heroku
 6. Website setup examples
 
 ### Identify the test branch
 
-Choosing a test branch is easy once you know how the repository is organized.  Use the list below to help you determine what to try.
+Choosing a test branch is easy.  Use the list below to help you understand how the repository is organized.
 
-* dev - The code in the dev branch will eventually feed the next release.  It is in a constant state of development and changes often.  Not everything in dev makes it into master.  Deploy this branch to test new features or bug fixes after initial development and before they're published to master.
-* release/name - Release branches freeze a snapshot of the dev branch for final testing before pushing to master for public use.  At this stage, squashing any last minute bugs is the focus.  Deploy the latest release branch to assist with final testing before public release.  
-* wip/name - The wip branches are snapshots of the dev branch.  They are used to develop a new feature or bug fix independent of the main development branch.  After initial development and testing, the code may be merged into dev.  Deploy one of these branches if you're interested in testing a specific new feature or bug fix.
+* dev - The dev branch will eventually feed the next release to master.  It is in constant development and changes often.  Not everything in dev makes it into master.  Deploy dev to test new features or bug fixes before they're pushed to a release branch.
+* release/name - Release branches freeze a snapshot of the dev branch.  Releases are used for final testing before pushing to master.  At this stage, the focus is squashing last minute bugs.  Deploy the latest release branch to assist with final testing.  
+* wip/name - The wip branches are snapshots of the dev branch.  They are used to develop a new feature or bug fix independently.  After initial development and testing, the code may be merged into dev.  Deploy one of these branches if you're interested in testing a specific new feature or bug fix during its development.
 
 ### Update your copy of dev
 
