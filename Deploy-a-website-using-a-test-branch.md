@@ -2,7 +2,7 @@
 
 1. Identify the test branch of code to deploy
 2. Update your copy of dev
-3. Create a test branch of the same name in your fork (if necessary)
+3. Create a test branch in your fork (if necessary)
 4. Update your branch using the Update Fork tool
 5. Deploy to Azure or Heroku
 6. Website setup examples
