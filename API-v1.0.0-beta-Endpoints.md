@@ -16,6 +16,6 @@ To keep data costs down, some of these return Tab Separated Values (TSV) by defa
 * `https://cgmtest.herokuapp.com/api/v1/treatments.json` (note that the non JSON version _also_ returns JSON)
 * `https://cgmtest.herokuapp.com/api/v1/profile.json` (note that the non JSON version _also_ returns JSON)
 * `https://cgmtest.herokuapp.com/api/v1/entries/sgv.json`
-* `https://cgmtestt.herokuapp.com/api/v1/profile/current` (note that the non JSON version _also_ returns JSON)
+* `https://cgmtest.herokuapp.com/api/v1/profile/current` (note that the non JSON version _also_ returns JSON)
 
 There is also `https://cgmtest.herokuapp.com/report` which allows you to generate reports from your data.
