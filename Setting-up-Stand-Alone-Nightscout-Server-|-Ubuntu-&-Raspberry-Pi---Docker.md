@@ -26,7 +26,7 @@ docker-compose up -d
 Done! Time to boot up your raspberry!
 
 
-Ubuntu (18 & 16 LTS):
+## Ubuntu (18 & 16 LTS):
 apt install docker.io
 systemctl start docker
 git clone https://github.com/nightscout/nightscout-docker
