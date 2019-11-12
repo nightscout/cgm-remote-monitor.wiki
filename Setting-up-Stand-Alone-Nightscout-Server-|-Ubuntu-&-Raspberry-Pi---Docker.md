@@ -16,21 +16,21 @@ SSH login: pirate/hypriot
 Source: https://blog.hypriot.com/getting-started-with-docker-on-your-arm-device/
 
 Login with ssh and run:
-sudo -i
-git clone https://github.com/dhermanns/rpi-nightscout
-cd rpi-nightscout
-nano docker-compose.yml
-     ---Edit the configuration file to your liking.
-docker-compose up -d
+* sudo -i
+* git clone https://github.com/dhermanns/rpi-nightscout
+* cd rpi-nightscout
+* nano docker-compose.yml
+*      ---Edit the configuration file to your liking.
+* docker-compose up -d
 
 Done! Time to boot up your raspberry!
 
 
 ## Ubuntu (18 & 16 LTS):
-apt install docker.io
-systemctl start docker
-git clone https://github.com/nightscout/nightscout-docker
-cd nightscout-docker
-nano docker-compose.yml
-docker-compose up -d
+* apt install docker.io
+* systemctl start docker
+* git clone https://github.com/nightscout/nightscout-docker
+* cd nightscout-docker
+* nano docker-compose.yml
+* docker-compose up -d
 
