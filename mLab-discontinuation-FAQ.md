@@ -54,7 +54,7 @@ Sadly not - Nightscout is built around MongoDB and running it in the easy to use
 
 ## When did I have to act on this, again?
 
-mLab will be shut down on September 1, 2020. If you have not migrated by that date, your Nightscout installation will stop working.
+The mLab MongoDB add-on will be removed from all Heroku apps on November 10, 2020, however, Heroku advise removing mLab by September 1, 2020. If you have not migrated by November 10, 2020, your Nightscout installation will stop working, so it is best to migrate it as soon as possible.
 
 ## Where can I get help?
 
