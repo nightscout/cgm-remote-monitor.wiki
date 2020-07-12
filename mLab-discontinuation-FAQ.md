@@ -44,6 +44,10 @@ Sadly this is a bit more complicated. What’s happened is, it appears some comb
 
 Yes.
 
+## Should I be angry at Heroku or mLab?
+
+Nope. Heroku is not involved at all in the mLab closure and has been very helpful in providing the detailed migration instructions. The mLab acquisition on the other hand is just part of how businesses operate and there's nothing here that's aimed specifically at making our lives harder - on the contrary people operating Atlas are being helpful to provide a path forward with the free Atlas tier.
+
 ## Can’t Nightscout do without MongoDB / can’t you just run that inside the Nightscout Server?
 
 Sadly not - Nightscout is built around MongoDB and running it in the easy to use hosting services is not possible as of now.
