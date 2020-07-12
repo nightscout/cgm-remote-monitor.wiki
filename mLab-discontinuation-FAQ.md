@@ -1,5 +1,5 @@
 
-**If you have Nightscout, and use Heroku and MLab plugin, or use Azure, you’re affected and need to read this.**
+**If you have Nightscout, use MLab, or use Azure, you’re affected and need to read this.**
 
 # mLab discontinuation
 
