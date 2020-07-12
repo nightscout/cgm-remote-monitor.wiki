@@ -3,6 +3,7 @@
 
 # mLab discontinuation
 
+Here's the notice: https://docs.mlab.com/mlab-to-atlas/
 You might have noticed there’s talk about mLab being discontinued or gotten an email about this from Heroku. What does this mean? To make it easier for you to understand what’s going on, here’s a mini primer on how Nightscout works.
 
 Nightscout is a web application developed using various technologies, mostly based on Node.js and other Javascript frameworks that run on a server or a web browser. The system comprises of four primary components:
