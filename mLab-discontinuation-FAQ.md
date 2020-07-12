@@ -7,10 +7,10 @@ You might have noticed there’s talk about mLab being discontinued or gotten an
 
 Nightscout is a web application developed using various technologies, mostly based on Node.js and other Javascript frameworks that run on a server or a web browser. The system comprises of four primary components:
 
-1. Nightscout Server application that is installed and run on Heroku, Azure on some other similar service
-2. Web based client application that runs on a web browser - this is the Nightscout graph you’ve seen in Chrome, Safari, Explorer or other browsers on your computer or phone. This part of the app is packaged into the server and is thus installed as part of the server.
-3. MongoDB Database, which is used to store all the data
-4. Uploader Application, an app made by another developer, used to send blood glucose data to the Nightscout Server
+1. **Nightscout Server** application that is installed and run on Heroku, Azure on some other similar service
+2. **Web based client** application that runs on a web browser - this is the Nightscout graph you’ve seen in Chrome, Safari, Explorer or other browsers on your computer or phone. This part of the app is packaged into the server and is thus installed as part of the server.
+3. **MongoDB Database**, which is used to store all the data
+4. **Uploader Application**, an app made by another developer, used to send blood glucose data to the Nightscout Server. This is the app that talks to your CGM or pump and includes apps like xDrip and the 600-series Uploader app, both of which run on an Android phone.
 
 The server application part implements something called a REST API, which is the technical term meaning a specific way the application can send and receive data. The Uploader Application sends the glucose data to the Server using the REST API, which in turn causes the Server to contact the MongoDB Database and tell it to persist the data into the database. So, as such, the Nightscout Server you’ve installed into Heroku or Azure has no “memory” of the glucose data at all - it’s all stored in MongoDB.
 
