@@ -25,7 +25,12 @@ Nightscout needs the MongoDB database to work. For those of us who’ve followed
 
 ## So what do I need to do?
 
-If you’re technically savvy, you have plenty of options such as self-hosting the MongoDB server. This is likely not viable for most of us. Fortunately, MongoDB now offers a free service in Atlas, similar to the free tier mLab offered.
+If you use MLab, you will need to migrate to Atlas.
+Fortunately, MongoDB also offers a [free sandbox in Atlas](https://www.mongodb.com/), similar to the free tier mLab.  In addition, there is a way to migrate existing data.
+
+New users are not affected, instead of going to MLab for a free sandbox, go to [MongoDB](https://www.mongodb.com/) instead.
+
+A new option is to pay T1Pal for a private hosted Nightscout experience.
 
 ## Migrating to Atlas for Heroku users
 
@@ -50,7 +55,6 @@ Yes.
 Yes, https://www.t1pal.com/ is run by Nightscout developers and offers private, managed Nightscout as a Service.  The privacy features are in response to prior conversations with FDA.  However, the site is in beta/MVP and does not offer: pushover, iftt, overrides, alexa, googlevoice, mmconnect, libre plugins, or Dexcom Share in Europe at this time.
 There is a monthly subscription fee that is used to ensure servers are running, support feature development, and business development to support vendor contracts and regulatory clearance.
  
-
 ## Should I be angry at Heroku or mLab?
 
 Nope. Heroku is not involved at all in the mLab closure and has been very helpful in providing the detailed migration instructions. The mLab acquisition on the other hand is just part of how businesses operate and there's nothing here that's aimed specifically at making our lives harder - on the contrary people operating Atlas are being helpful to provide a path forward with the free Atlas tier.
