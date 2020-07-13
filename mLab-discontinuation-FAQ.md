@@ -21,7 +21,7 @@ Now, when installing Nightscout, you might remember there were several steps to 
 
 ## So what does this mean in practice?
 
-Nightscout needs the MongoDB database to work. For those of us who’ve followed the installation instructions provided by the Nightscout support team, you’re using MongoDB service from a company called mLab. mLab was acquired by a company called MongoDB (the original makers of the database) and the old mLab service is in process of being shut down on September 1, 2020. If you want to continue using Nightscout after this date, you have to change over to some new alternative service to get access to MongoDB.
+Nightscout needs the MongoDB database to work. For those of us who’ve followed the installation instructions provided by the Nightscout support team, you’re using MongoDB service from a company called mLab. mLab was acquired by a company called MongoDB (the original makers of the database) and MongoDB is in process of migrating mLab customers to their Atlas product. The company has requested their customers (that's us!) take action by September 1, 2020. If you want to continue using Nightscout, you have to change over to some new alternative service such as MongoDB Atlas to get access to MongoDB once the old mLab service is shut down.
 
 ## So what do I need to do?
 
