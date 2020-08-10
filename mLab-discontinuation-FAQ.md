@@ -35,7 +35,7 @@ A new option is to pay T1Pal for a private hosted Nightscout experience.
 ## Migrating to Atlas for Heroku users
 
 1. If it’s been more than a year since you last updated your Nightscout installation, it’s highly likely you have to update your Nightscout installation for it to work with the new Atlas service. Basically, MongoDB has seen significant development over the years and if you have an old installation, you probably have an old incompatible version of the software the Nightscout Server uses to communicate with MongoDB. The instructions on how to update your site are here: http://www.nightscout.info/wiki/welcome/how-to-update-to-latest-cgm-remote-monitor-aka-cookie
-2. After updating your site, you need to migrate your MongoDB service from mLab to MongoDB Atlas. Heroku and MongoDB have authored detailed instructions on how to migrate over to the new free Atlas service: https://docs.mlab.com/how-to-migrate-sandbox-heroku-addons-to-atlas/
+2. After updating your site, you need to migrate your MongoDB service from mLab to MongoDB Atlas. Heroku and MongoDB have authored detailed instructions on how to migrate over to the new free Atlas service: https://docs.mlab.com/how-to-migrate-nightscout-sandbox-heroku-addons-to-atlas/
 
 ## Migrating to Atlas for Azure users
 
