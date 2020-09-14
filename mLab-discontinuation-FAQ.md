@@ -42,7 +42,7 @@ A new option is to pay T1Pal for a private hosted Nightscout experience.
 Sadly this is a bit more complicated. What’s happened is, it appears some combination of changes in Azure and the Nightscout software have caused the free Azure hosting tier to run out of resources when a new Nightscout version is installed to Azure. We’re in process of looking at authoring better instructions for you, but for now if you want to act on this immediately:
 
 1. Migrate from Azure to Heroku: https://bfaloona.github.io/loopdocs/nightscout/azure_migration/
-2. After installing your site in Heroku, migrate your MongoDB service from mLab to MongoDB Atlas. Heroku and MongoDB have authored detailed instructions on how to migrate over to the new free Atlas service: https://docs.mlab.com/how-to-migrate-sandbox-heroku-addons-to-atlas/
+2. After installing your site in Heroku, migrate your MongoDB service from mLab to MongoDB Atlas. Heroku and MongoDB have authored detailed instructions on how to migrate over to the new free Atlas service: https://docs.mlab.com/how-to-migrate-nightscout-sandbox-heroku-addons-to-atlas/
 
 # FAQ
 
