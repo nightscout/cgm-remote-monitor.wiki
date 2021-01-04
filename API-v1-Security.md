@@ -16,3 +16,7 @@ The V1 REST API also supports authentication by using the tokens created i. To a
 
 1) Send the token without hashing in the API-SECRET header, and 
 2) Request a JWT token by sending an access token as a REST GET to `/api/v2/authorization/request/<token>`, parse the token from the results, and then in subsequent requests using the Bearer authorisation method of sending `Authorisation: Bearer <JWT>` in each REST API call. Note the JWT expires periodically and you need to re-request the JWT as it expires. The `exp` parameter in the call to fetch the token will contain the expiration timestamp for the token.
+
+## Closing unauthenticated API reads
+
+Set the `AUTH_DEFAULT_ROLES` variable to `denied` to prevent unauthenticated reads.
