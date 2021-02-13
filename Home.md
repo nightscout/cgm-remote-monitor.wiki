@@ -1,7 +1,7 @@
 # User documentation
 
+* Nightscout documentation lives in the [Nightscout documentation website](https://nightscout.github.io)
 * [mLab discontinuation FAQ](mLab-discontinuation-FAQ)
-* Additional documentation at [Nightscout.info](http://http://www.nightscout.info)
 
 # Developer Documentation
 
@@ -14,7 +14,7 @@ We have been adding a lot of features, so I decided to start compiling some (pre
 ## Nightscout API v1.0.0-beta
 These endpoints and the format of the data the API delivers is subject to change before the API v1.0 release.
 * [API Endpoints](API-v1.0.0-beta-Endpoints)
-* [API Security: API_SECRET](API-v1.0.0-beta-Security)
+* [API Security: API_SECRET and tokens](API-v1-Security)
 
 ## Nightscout Client Javascript
 * [Client: ui-utils.js](./Client:-ui-utils.js)
