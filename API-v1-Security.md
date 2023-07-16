@@ -12,7 +12,7 @@ Just make sure you use a dash instead of an underscore in the HTTP Header (`API-
 
 ## Token authentication
 
-The V1 REST API also supports authentication by using the tokens created in the __Subjects - People, Devices, etc.__ section of the __Admin Tools__. To authenticate using a token, you have two options:
+The V1 REST API also supports authentication by using the tokens created in the *Subjects - People, Devices, etc.* section of the *Admin Tools*. To authenticate using a token, you have two options:
 
 1) Send the token without hashing in the API-SECRET header, and 
 2) Request a JWT token by sending an access token as a REST GET to `/api/v2/authorization/request/<token>`, parse the token from the results, and then in subsequent requests using the Bearer authorisation method of sending `Authorization: Bearer <JWT>` in each REST API call. Note the JWT expires periodically and you need to re-request the JWT as it expires. The `exp` parameter in the call to fetch the token will contain the expiration timestamp for the token.
